@@ -114,5 +114,3 @@ These expressions are documented from the project work; the `.pbix` remains the 
 ## Credits
 
 Original dataset and project questions: [Maven Analytics — Mexico Toy Sales](https://mavenanalytics.io/data-playground/mexico-toy-sales).
-
-This is an independent portfolio project and is not an official Maven Analytics report.
